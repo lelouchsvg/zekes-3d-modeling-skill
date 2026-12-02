@@ -1,0 +1,5 @@
+{
+  "name": "zekes-3d-modeling",
+  "description": "Reference-driven 3D modeling workflow for Blender, with fitting, shading, optimization and review diagnostics. Requires an accessible Blender installation.",
+  "version": "0.1.2-beta"
+}
