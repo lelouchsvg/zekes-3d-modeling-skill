@@ -1,0 +1,11 @@
+{
+  "px_m": 0.004,
+  "mask_k": 2,
+  "elev_deg": 0.0,
+  "threshold": 0.06,
+  "views": {
+    "front": {"box": [10, 10, 250, 340], "floor": 315, "centre": 130, "camera": "front"},
+    "side":  {"box": [260, 10, 500, 340], "floor": 315, "centre": 380, "camera": "side"},
+    "back":  {"box": [510, 10, 750, 340], "floor": 315, "centre": 630, "camera": "back"}
+  }
+}

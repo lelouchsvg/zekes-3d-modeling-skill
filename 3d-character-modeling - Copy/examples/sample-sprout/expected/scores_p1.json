@@ -1,0 +1,74 @@
+{
+ "sheet_consistency_cap": {
+  "front_vs_own_mirror": 0.997,
+  "front_vs_mirrored_back": 0.997
+ },
+ "build": {
+  "front": 0.869,
+  "front_aligned": 0.893,
+  "side": 0.913,
+  "side_aligned": 0.928,
+  "back": 0.869,
+  "back_aligned": 0.893
+ },
+ "fit": {
+  "front": 0.94,
+  "front_aligned": 0.943,
+  "side": 0.967,
+  "side_aligned": 0.966,
+  "back": 0.94,
+  "back_aligned": 0.942
+ },
+ "optimize": {
+  "before": {
+   "Head": 6800,
+   "Sprout": 1500,
+   "Body": 4000,
+   "Backpack": 1500,
+   "Arm_L": 1200,
+   "Arm_R": 1200,
+   "Leg_L": 1200,
+   "Leg_R": 1200
+  },
+  "after": {
+   "Head": 1199,
+   "Sprout": 321,
+   "Body": 769,
+   "Backpack": 265,
+   "Arm_L": 271,
+   "Arm_R": 272,
+   "Leg_L": 255,
+   "Leg_R": 253
+  },
+  "buried_faces_removed": {
+   "Head": 136,
+   "Sprout": 122,
+   "Body": 689,
+   "Backpack": 367,
+   "Arm_L": 47,
+   "Arm_R": 47,
+   "Leg_L": 100,
+   "Leg_R": 102
+  }
+ },
+ "optimized": {
+  "front": 0.94,
+  "front_aligned": 0.943,
+  "side": 0.966,
+  "side_aligned": 0.967,
+  "back": 0.94,
+  "back_aligned": 0.943
+ },
+ "optimized_max_iou_drop": 0.001,
+ "tris": {
+  "Head": 1199,
+  "Sprout": 321,
+  "Body": 769,
+  "Backpack": 265,
+  "Arm_L": 271,
+  "Arm_R": 272,
+  "Leg_L": 255,
+  "Leg_R": 253
+ },
+ "tris_total": 3605
+}
